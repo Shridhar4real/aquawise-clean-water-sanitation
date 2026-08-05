@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaWise — Clean Water & Sanitation AI Assistant</title>
+  <meta name="description" content="AquaWise is an AI-powered assistant educating communities on water conservation techniques and clean sanitation practices under UN Sustainable Development Goal 6.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <div class="logo-icon">💧</div>
+        <span>AquaWise</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#sdg6">SDG Goal 6</a></li>
+        <li><a href="#watsonx">Watsonx Retrospective</a></li>
+        <li><a href="#team">Team Credits</a></li>
+        <li>
+          <button class="btn-primary" id="nav-launch-chat">
+            <span>💬 Launch Assistant</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="overview">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge">
+          <span>🌊 UN SDG Goal 6 & IBM Call for Code</span>
+        </div>
+        <h1 class="hero-title">Empowering Communities for <span>Clean Water & Sanitation</span></h1>
+        <p class="hero-description">
+          AquaWise is an intelligent conversational AI assistant built to educate citizens on actionable water-saving habits, pollution prevention, and sustainable sanitation practices.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="document.getElementById('chat-trigger').click()">
+            <span>✨ Try Live Chatbot</span>
+          </button>
+          <a href="https://github.com/shridhar4real/aquawise-clean-water-sanitation" target="_blank" class="btn-outline">
+            ⭐ GitHub Repository
+          </a>
+        </div>
+      </div>
+      
+      <!-- Graphic Visual Card -->
+      <div class="hero-graphic">
+        <div class="card" style="background: var(--bg-gradient); color: white; text-align: center; padding: 48px 32px;">
+          <div style="font-size: 4rem; margin-bottom: 16px;">🚿💧🌾</div>
+          <h2 style="font-size: 2rem; margin-bottom: 12px;">AquaWise AI</h2>
+          <p style="opacity: 0.9; max-width: 360px; margin: 0 auto 24px;">
+            "Every drop counts! Small daily changes create massive global water security."
+          </p>
+          <div style="background: rgba(255,255,255,0.2); backdrop-filter: blur(8px); padding: 12px 20px; border-radius: 99px; display: inline-flex; gap: 12px; font-weight: 600;">
+            <span>10+ Daily Tips</span> • <span>Sanitation Advice</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="container">
+
+    <!-- Notice Box: IBM Cloud Expiry & Phase 2 Transition -->
+    <section class="notice-box">
+      <div class="notice-icon">ℹ️</div>
+      <div class="notice-content">
+        <h4>Portfolio Availability & Service Expiry Note</h4>
+        <p>
+          The Phase 1 prototype of AquaWise was originally deployed on <strong>IBM Watsonx Assistant (IBM Cloud Lite Tier)</strong>. Because IBM Cloud Lite free instances automatically deprovision after 30 days of inactivity, we developed <strong>Phase 2</strong>: a fully functional, open-source JavaScript conversational engine built with <strong>Antigravity</strong> that runs live natively in your browser with 100% uptime!
+        </p>
+      </div>
+    </section>
+
+    <!-- SDG Goal 6 & Features Section -->
+    <section class="features-section" id="sdg6">
+      <div class="section-header">
+        <h2 class="section-title">Why Clean Water & Sanitation?</h2>
+        <p style="color: var(--text-muted);">
+          Addressing UN SDG Goal 6 requires empowering individuals with knowledge and actionable conservation techniques.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">🚰</div>
+          <h3>10+ Household Conservation Habits</h3>
+          <p>
+            Learn practical daily steps like turning off running taps while brushing, repairing leaks, running full loads, and harvesting rainwater.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🧼</div>
+          <h3>Sanitation & Hygiene Standards</h3>
+          <p>
+            Understand safe water purification techniques, septic maintenance, eco-friendly soaps, and preventing chemical runoff.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Phase 2 Antigravity Engine</h3>
+          <p>
+            Client-side NLP intent matching, instant latency (&lt;10ms), dynamic suggestion chips, and graceful human agent escalation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Retrospective Section: IBM Watsonx Assistant Phase 1 -->
+    <section class="features-section" id="watsonx" style="padding-top: 40px;">
+      <div class="section-header">
+        <h2 class="section-title">Phase 1: IBM Watsonx Assistant Build</h2>
+        <p style="color: var(--text-muted);">
+          Original no-code architecture designed during the IBM SkillsBuild Masterclass using Watsonx Actions, Steps, & Variables.
+        </p>
+      </div>
+
+      <div style="background: white; border-radius: var(--radius-lg); padding: 36px; box-shadow: var(--shadow-soft); border: 1px solid rgba(0,180,216,0.15);">
+        <h3 style="color: var(--primary-navy); margin-bottom: 16px;">Watsonx Assistant Conversational Flows</h3>
+        <p style="color: var(--text-muted); margin-bottom: 24px;">
+          The initial Watsonx Assistant project mapped out user intent matching for water conservation phrases, configured response steps with embedded image URLs, and established multi-turn confirmation loops.
+        </p>
+
+        <!-- Mockup Visual Display of Screenshots -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
+          <div style="background: var(--light-cyan); padding: 20px; border-radius: var(--radius-md); text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 8px;">💬</div>
+            <strong style="color: var(--primary-navy);">1. Welcome Greeting</strong>
+            <p style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">Friendly water helper prompt & suggestion pills.</p>
+          </div>
+          <div style="background: var(--light-cyan); padding: 20px; border-radius: var(--radius-md); text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 8px;">📜</div>
+            <strong style="color: var(--primary-navy);">2. 10 Water Tips</strong>
+            <p style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">Detailed daily conservation steps & leak repair.</p>
+          </div>
+          <div style="background: var(--light-cyan); padding: 20px; border-radius: var(--radius-md); text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 8px;">🔄</div>
+            <strong style="color: var(--primary-navy);">3. Multi-turn Loop</strong>
+            <p style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">Confirmation options to explore more water topics.</p>
+          </div>
+          <div style="background: var(--light-cyan); padding: 20px; border-radius: var(--radius-md); text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 8px;">🤝</div>
+            <strong style="color: var(--primary-navy);">4. Agent Fallback</strong>
+            <p style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">Seamless escalation to human advisors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Team Credits Section -->
+  <section class="team-section" id="team">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Team Internunity</h2>
+        <p style="color: var(--text-muted);">
+          Recognizing the team members who created the original AquaWise project under the IBM SkillsBuild Masterclass.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="member-card">
+          <div class="member-avatar">SN</div>
+          <div class="member-name">Shridhar Naik</div>
+          <div class="member-role">Team Lead & Developer</div>
+          <a href="https://github.com/shridhar4real" target="_blank" style="color: var(--primary-deep-blue); font-size: 0.875rem; text-decoration: none; display: inline-block; margin-top: 8px;">@shridhar4real</a>
+        </div>
+
+        <div class="member-card">
+          <div class="member-avatar">AC</div>
+          <div class="member-name">Asmita Choudhry</div>
+          <div class="member-role">Team Member</div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-avatar">VS</div>
+          <div class="member-name">Vaibhavi Shinde</div>
+          <div class="member-role">Team Member</div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-avatar">SC</div>
+          <div class="member-name">Sanjana Choudhary</div>
+          <div class="member-role">Team Member</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Chatbot Widget -->
+  <button class="chat-widget-trigger" id="chat-trigger" aria-label="Open AquaWise AI Chatbot">
+    <span class="pulse-ring"></span>
+    💧
+  </button>
+
+  <!-- Chatbot Drawer / Panel -->
+  <div class="chat-drawer" id="chat-drawer">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="bot-avatar-header">💧</div>
+        <div class="bot-title-text">
+          <h4>AquaWise AI</h4>
+          <div class="bot-status">
+            <span class="status-dot"></span> Online • Phase 2 Engine
+          </div>
+        </div>
+      </div>
+      <button class="btn-close-chat" id="close-chat" aria-label="Close Chat">✕</button>
+    </div>
+
+    <!-- Chat Feed -->
+    <div class="chat-messages" id="chat-messages"></div>
+
+    <!-- Suggestion Chips Container -->
+    <div class="chips-container" id="chips-container"></div>
+
+    <!-- Input Bar -->
+    <div class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="Ask about water saving or sanitation..." autocomplete="off">
+      <button class="btn-send" id="send-btn" aria-label="Send Message">
+        ➤
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>AquaWise — Built by <strong>Team Internunity</strong> (Shridhar Naik, Asmita Choudhry, Vaibhavi Shinde, Sanjana Choudhary)</p>
+      <p style="margin-top: 8px; font-size: 0.825rem;">
+        Hosted on <a href="https://github.com/shridhar4real/aquawise-clean-water-sanitation" target="_blank">GitHub Pages</a> under the MIT License.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/chatbot.js"></script>
+  <script>
+    // Header launch button trigger
+    document.getElementById('nav-launch-chat').addEventListener('click', () => {
+      document.getElementById('chat-trigger').click();
+    });
+  </script>
+</body>
+</html>
