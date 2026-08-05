@@ -27,7 +27,7 @@ Access to safe drinking water and effective sanitation is a fundamental human ne
 **Team Name**: `TEAM INTERNUNITY`  
 Developed under the **IBM SkillsBuild / Call for Code Masterclass**:
 
-- 🌟 **Shridhar Naik** (Lead / Developer) — [@shridhar4real](https://github.com/shridhar4real)
+- 🌟 **Shridhar Naik** (Team Member) — [@shridhar4real](https://github.com/shridhar4real)
 - 🌟 **Asmita Choudhry** (Team Member)
 - 🌟 **Vaibhavi Shinde** (Team Member)
 - 🌟 **Sanjana Choudhary** (Team Member)
